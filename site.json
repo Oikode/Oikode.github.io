@@ -1,0 +1,152 @@
+{
+  "name": "Oikode",
+  "general": [
+    { "route": "/", "title": "Oikode", "label": "Start", "description": "Oikode verbindet Oikos und Code: kleine, offene Bausteine für Werkzeuge in Gemeinde und Verein.", "source": "start.md",
+      "hero": {
+        "actions": [
+          { "label": "ChurchTools Integration", "route": "/churchtoolsintegration/", "style": "primary" }
+        ]
+      } }
+  ],
+  "legal": [
+    { "route": "/impressum/", "title": "Impressum", "label": "Impressum", "description": "Anbieterkennzeichnung und rechtliche Angaben zu diesem Angebot.", "source": "impressum.md" },
+    { "route": "/datenschutz/", "title": "Datenschutzerklärung", "label": "Datenschutz", "description": "Welche Daten beim Besuch dieser Website anfallen und welche Rechte du hast.", "source": "datenschutz.md" }
+  ],
+  "families": [
+    {
+      "slug": "churchtoolsintegration",
+      "label": "ChurchTools Integration",
+      "summary": "ChurchTools mit WordPress verbinden: Termine synchronisieren und als Liste, Raster oder Kalender ausgeben.",
+      "hub": {
+        "title": "WordPress Integration für ChurchTools",
+        "label": "Überblick",
+        "description": "Professionelle Kalender-Integration: ChurchTools-Termine synchronisieren und modern in WordPress ausgeben.",
+        "source": "churchtoolsintegration/ueberblick.md",
+        "hero": {
+          "actions": [
+            { "label": "Backend-Demo", "url": "https://plugin.feg-aschaffenburg.de/backend-demo", "style": "primary" },
+            { "label": "Downloads", "url": "https://github.com/Oikode/oikode-ct-suite/releases", "style": "secondary" },
+            { "label": "Dokumentation", "route": "/churchtoolsintegration/ct-suite/shortcodes/", "style": "secondary" }
+          ],
+          "features": [
+            { "title": "Synchronisation", "text": "Kalender, Termine, Details, Ort, Tags und Dienste werden importiert – manuell oder nach Zeitplan." },
+            { "title": "Acht Ansichten", "text": "Terminliste, Karten-Raster, Kalender (Monat/Woche/Tag), Einzeltermin, Karussell, Countdown, Ablauf und Gruppen." },
+            { "title": "Shortcode oder Block", "text": "Sieben Shortcodes und acht passende Gutenberg-Blöcke mit Live-Vorschau im Editor." },
+            { "title": "Info pro Termin", "text": "Direkt, Info-Icon, Tooltip oder Klick-Modal – eine Info-Art pro Termin, überall wählbar." },
+            { "title": "Kalenderfarben & Design", "text": "Farben aus ChurchTools übernehmen, Theme nutzen oder eigene Farben, Radius und Abstand." },
+            { "title": "Sicherheit & Tempo", "text": "Lokale Datenhaltung, Prepared Statements, Nonce-Prüfung – schnelle, kontrollierte Ausgaben." }
+          ]
+        }
+      },
+      "plugins": [
+        {
+          "slug": "ct-suite",
+          "label": "Oikode CT Suite",
+          "group": "Hauptplugin",
+          "summary": "ChurchTools mit WordPress verbinden: Termine synchronisieren und als Liste, Raster, Kalender, Einzeltermin, Karussell, Countdown, Ablauf oder Gruppenverzeichnis ausgeben – als Shortcode oder Gutenberg-Block.",
+          "version": "0.12.23",
+          "sources": [
+            { "label": "Projekt und Quellcode", "url": "https://github.com/Oikode/oikode-ct-suite" }
+          ],
+          "pages": [
+            { "slug": "", "title": "Oikode CT Suite", "label": "Überblick", "description": "WordPress-Integration für ChurchTools: Kalender, Termine, Dienste und Gruppen synchronisieren und als Liste, Raster, Kalender (Monat, Woche, Tag), Einzeltermin, Karussell, Countdown, Ablauf oder Gruppenverzeichnis ausgeben.", "source": "ct-suite/ueberblick.md",
+              "preview": "ct-suite/vorschau.html",
+              "hero": {
+                "actions": [
+                  { "label": "Funktionen entdecken", "route": "/churchtoolsintegration/ct-suite/shortcodes/", "style": "primary" },
+                  { "label": "Demo ansehen", "route": "/churchtoolsintegration/", "style": "secondary" }
+                ],
+                "features": [
+                  { "title": "Acht Darstellungsformen", "text": "Terminliste, Karten-Raster, Kalender (Monat/Woche/Tag), Einzeltermin, Karussell, Countdown, Ablauf und Gruppenverzeichnis." },
+                  { "title": "Shortcode oder Block", "text": "Sieben Shortcodes (okcts_events, okcts_grid, okcts_calendar, okcts_event, okcts_countdown, okcts_agenda, okcts_groups) und acht passende Gutenberg-Blöcke mit Live-Vorschau." },
+                  { "title": "Info pro Termin wählbar", "text": "Direkt, Info-Icon, Tooltip oder Klick-Modal – eine Info-Art pro Termin, für Liste, Raster und Kalender." },
+                  { "title": "Kalenderfarben & eigenes Design", "text": "Farben aus ChurchTools übernehmen, Theme-Farben nutzen oder eigene Farben, Radius und Abstand wählen." },
+                  { "title": "Filter & Archive", "text": "Kalender- und Tag-Filter, kommende oder vergangene Termine, eigene Sortierung." },
+                  { "title": "Details im Modal", "text": "Klick auf einen Termin öffnet Bild, Beschreibung, Ort, Zeit und zugeordnete Dienste." }
+                ]
+              } },
+            { "slug": "shortcodes", "title": "Shortcodes und Blöcke", "label": "Shortcodes & Blöcke", "description": "Kopierbare Beispiele für Terminliste, Raster und Kalender inklusive der passenden Gutenberg-Blöcke.", "source": "ct-suite/shortcodes.md" }
+          ]
+        },
+        {
+          "slug": "suite",
+          "label": "ChurchTools Suite",
+          "group": "Hauptplugin",
+          "summary": "ChurchTools-Termine mit WordPress verbinden: Installation, Synchronisation, Ansichten und Betrieb (bisherige Version).",
+          "version": "1.3.0.17",
+          "sources": [
+            { "label": "Bisherige öffentliche Dokumentation", "url": "https://plugin.feg-aschaffenburg.de/dokumentation/" },
+            { "label": "Projekt und Quellcode", "url": "https://github.com/feg-aschaffenburg/churchtools-suite" }
+          ],
+          "pages": [
+            { "slug": "", "title": "ChurchTools Integration Suite", "label": "Überblick", "description": "WordPress-Integration für ChurchTools: Kalender, Termine und Dienste synchronisieren und als Listen, Raster, Kalender, Countdown oder Karussell ausgeben.", "source": "churchtools-suite/ueberblick.md",
+              "hero": {
+                "actions": [
+                  { "label": "Downloads & Updates", "route": "/churchtoolsintegration/suite/downloads/", "style": "primary" },
+                  { "label": "Demo ansehen", "url": "https://plugin.feg-aschaffenburg.de/", "style": "secondary" },
+                  { "label": "Zur Einrichtung", "route": "/churchtoolsintegration/suite/einrichtung/", "style": "secondary" }
+                ],
+                "features": [
+                  { "title": "2-Phasen-Synchronisation", "text": "Termine und eigenständige Appointments werden in zwei Phasen importiert und dabei vor Duplikaten bewahrt." },
+                  { "title": "Verbindung mit Keep-Alive", "text": "Cookie-basierte ChurchTools-Verbindung mit automatischem Session-Keep-Alive über WP-Cron." },
+                  { "title": "Über ein Dutzend Ansichten", "text": "Listen, Raster, Monatskalender, Countdown und Karussell – responsive und anpassbar." },
+                  { "title": "Dienste & Tags", "text": "Dienste mit zugeordneten Personen sowie Event-Tags mit Farben und Filtern ausgeben." },
+                  { "title": "Gutenberg & Elementor", "text": "Block mit Vorschau im Editor; das Elementor-Widget kommt über das eigene Addon." },
+                  { "title": "Sicherheit & Tempo", "text": "Lokale Datenhaltung, Prepared Statements und Nonce-Prüfung für schnelle, kontrollierte Ausgaben." }
+                ]
+              } },
+            { "slug": "installation", "title": "Installation und Voraussetzungen", "label": "Installation", "description": "Voraussetzungen prüfen, das Release-ZIP installieren und Updates vorbereiten.", "source": "churchtools-suite/installation.md" },
+            { "slug": "einrichtung", "title": "Verbindung und erster Sync", "label": "Einrichtung", "description": "ChurchTools verbinden, Kalender auswählen und die erste Terminliste anzeigen.", "source": "churchtools-suite/einrichtung.md" },
+            { "slug": "shortcodes", "title": "Shortcodes und Gutenberg", "label": "Shortcodes & Blöcke", "description": "Kopierbare Beispiele für Listen, Raster, Kalender, Countdown und Einzeltermine.", "source": "churchtools-suite/shortcodes.md" },
+            { "slug": "ansichten", "title": "Ansichten und Event-Details", "label": "Ansichten", "description": "Die passende Terminansicht wählen und Modal- oder Einzelansichten konfigurieren.", "source": "churchtools-suite/ansichten.md" },
+            { "slug": "gestaltung", "title": "Gestaltung und Presets", "label": "Gestaltung", "description": "Ansichten konfigurieren und eigene Anpassungen updatefest halten.", "source": "churchtools-suite/gestaltung.md" },
+            { "slug": "betrieb", "title": "Synchronisation und laufender Betrieb", "label": "Betrieb & Datenschutz", "description": "Lokale Datenhaltung, automatische Synchronisation und öffentliche Inhalte bewusst verwalten.", "source": "churchtools-suite/betrieb.md" },
+            { "slug": "hilfe", "title": "Fehlersuche und häufige Fragen", "label": "Hilfe & FAQ", "description": "Verbindungsprobleme, leere Ansichten und veraltete Daten gezielt eingrenzen.", "source": "churchtools-suite/hilfe.md" },
+            { "slug": "downloads", "title": "Downloads und Updates", "label": "Downloads & Updates", "description": "Installierbare Release-ZIPs finden und bestehende Updatewege beibehalten.", "source": "churchtools-suite/downloads.md" }
+          ]
+        },
+        {
+          "slug": "elementor-integration",
+          "label": "Elementor Integration",
+          "group": "Addons",
+          "summary": "ChurchTools-Inhalte im Elementor-Editor gestalten: acht Widgets für alle Ansichten der Suite. Benötigt die Suite und Elementor.",
+          "version": "0.3.4",
+          "sources": [
+            { "label": "Projekt und Quellcode", "url": "https://github.com/Oikode/oikode-ct-elementor" }
+          ],
+          "pages": [
+            { "slug": "", "title": "Elementor Integration", "label": "Anleitung", "description": "Die ChurchTools-Widgets installieren, konfigurieren und im Elementor-Editor verwenden.", "source": "elementor-integration/anleitung.md" }
+          ]
+        },
+        {
+          "slug": "posts-sync",
+          "label": "Posts Sync",
+          "group": "Addons",
+          "summary": "ChurchTools-Gruppenposts als WordPress-Inhalte übernehmen und kontrolliert veröffentlichen.",
+          "version": "0.2.0.4",
+          "sources": [
+            { "label": "Bisherige Addon-Seite", "url": "https://plugin.feg-aschaffenburg.de/churchtools-suite-addons/addon-posts-sync/" },
+            { "label": "Projekt und Quellcode", "url": "https://github.com/feg-aschaffenburg/churchtools-suite-posts-sync" }
+          ],
+          "pages": [
+            { "slug": "", "title": "Posts Sync", "label": "Anleitung", "description": "Gruppen auswählen, Zieltyp und Status festlegen und synchronisierte Berichte ausgeben.", "source": "posts-sync/anleitung.md" }
+          ]
+        },
+        {
+          "slug": "presentations",
+          "label": "Presentations",
+          "group": "Addons",
+          "summary": "Präsentationsseiten aus vorhandenen ChurchTools-Ansichten für Bildschirme zusammenstellen.",
+          "version": "0.1.4",
+          "sources": [
+            { "label": "Bisherige Addon-Seite", "url": "https://plugin.feg-aschaffenburg.de/churchtools-suite-addons/addon-presentations/" },
+            { "label": "Projekt und Quellcode", "url": "https://github.com/feg-aschaffenburg/churchtools-suite-presentations" }
+          ],
+          "pages": [
+            { "slug": "", "title": "Presentations", "label": "Anleitung", "description": "Eine Präsentationsseite einrichten und ihre Darstellung auf dem Zielbildschirm prüfen.", "source": "presentations/anleitung.md" }
+          ]
+        }
+      ]
+    }
+  ]
+}

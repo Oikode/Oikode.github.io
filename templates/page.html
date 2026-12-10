@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+  <title>{{title}} · Oikode</title>
+  <link rel="stylesheet" href="{{root}}styles.css">
+</head>
+<body class="docs-page">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="{{root}}" aria-label="Oikode Startseite">oikode<span aria-hidden="true">.</span></a>
+    <nav aria-label="Hauptnavigation">{{navigation}}</nav>
+  </header>
+  <div class="site-note shell"><strong>Hinweis:</strong> Anleitungen und Beispiele werden ohne Gewährleistung bereitgestellt („as is“). Maßgeblich sind die Release-Seiten der jeweiligen Erweiterung. → <a href="{{root}}impressum/">Impressum &amp; Haftung</a></div>
+  <div class="doc-layout shell">
+    <aside class="doc-sidebar">{{sidebar}}</aside>
+    <main id="inhalt" class="doc-main">
+      <nav class="breadcrumbs" aria-label="Brotkrümelnavigation">{{breadcrumbs}}</nav>
+      <header class="doc-heading">
+        <p class="eyebrow">{{eyebrow}}</p>
+        <h1>{{title}}</h1>
+        <p class="intro">{{description}}</p>
+        {{version}}
+        {{actions}}
+      </header>
+      {{toc}}
+      {{features}}
+      {{preview}}
+      <article class="doc-content">{{content}}</article>
+      {{directory}}
+      {{sources}}
+      {{pagination}}
+    </main>
+  </div>
+  <footer class="site-footer shell">
+    <p><strong>Oikode</strong> · Ein unabhängiges Projekt von Kai Naumann.</p>
+    <p>Kein offizielles Angebot des ChurchTools-Anbieters. Maßgeblich sind die Lizenzbedingungen der jeweiligen Erweiterung und das anwendbare Recht.</p>
+    <p>Keine externen Schriftarten, Analyse-Skripte oder eingebetteten Demos.</p>
+    <a href="https://github.com/Oikode">Oikode auf GitHub</a>
+    <nav class="legal-nav" aria-label="Rechtliches">{{legal}}</nav>
+  </footer>
+</body>
+</html>
