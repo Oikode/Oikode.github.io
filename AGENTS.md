@@ -6,7 +6,7 @@ This repository contains the public static Oikode website and plugin documentati
 
 The public documentation is curated in `content/`. Never copy or recursively import private project documentation, access inventories, SSH configuration, credentials or production/demo data. Do not publish the entire repository as a webroot.
 
-Build output is `_site/` only. It carries a permanent liability notice and is indexable; Impressum and Datenschutz contain the filled provider details. The existing root `index.html` is an earlier landing-page draft, not the generated documentation site. Deployment happens by uploading `_site/` to the FEG webroot (`oikode` SSH alias, `/var/www/clients/client436/web3044/web`); GitHub Pages publishing still uses the repository root. Never push to GitHub or change DNS without explicit approval.
+Build output is `_site/` only. It carries a permanent liability notice and is indexable; Impressum and Datenschutz contain the filled provider details. The existing root `index.html` is an earlier landing-page draft, not the generated documentation site. oikode.de is live as a WordPress multisite on the FEG webroot since 12/2026 (see dev-shared/oikode/KONZEPT.md section 8) - do NOT upload `_site/` there, it would damage the WordPress installation. This repository now serves as the documentation source archive; the live ChurchTools documentation is maintained in the WordPress multisite. GitHub Pages publishing uses the repository root. Never push to GitHub or change DNS without explicit approval.
 
 ## Development and verification
 
